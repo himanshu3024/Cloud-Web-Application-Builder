@@ -1,0 +1,149 @@
+{
+	"Name": "My Estimate",
+	"Total Cost": {
+		"monthly": "113.80",
+		"upfront": "0.00",
+		"12 months": "1365.60"
+	},
+	"Metadata": {
+		"Currency": "USD",
+		"Locale": "en_US",
+		"Created On": "1/15/2026",
+		"Legal Disclaimer": "AWS Pricing Calculator provides only an estimate of your AWS fees and doesn't include any taxes that might apply. Your actual fees depend on a variety of factors, including your actual usage of AWS services.",
+		"Share Url": "https://calculator.aws/#/estimate?utm_source=chatgpt.com&id=729ff66a1b201e799e4a8d487c798ce6158ccbe0"
+	},
+	"Groups": {
+		"Services": [
+			{
+				"Service Name": "Application Load Balancer",
+				"Region": "US East (N. Virginia)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "17.89",
+					"upfront": "0.00",
+					"12 months": "214.68"
+				},
+				"Properties": {
+					"Number of Application Load Balancers": "1"
+				}
+			},
+			{
+				"Service Name": "Amazon EC2 ",
+				"Region": "US East (N. Virginia)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "35.17",
+					"upfront": "0.00",
+					"12 months": "422.02"
+				},
+				"Properties": {
+					"Tenancy": "Shared Instances",
+					"Operating system": "Linux",
+					"Workload": "Consistent, Number of instances: 2",
+					"Advance EC2 instance": "t3.small",
+					"Pricing strategy": "On-Demand Utilization: 100 %Utilized/Month",
+					"Enable monitoring": "disabled",
+					"EBS Storage amount": "30 GB",
+					"DT Inbound: Not selected": "0 TB per month",
+					"DT Outbound: Not selected": "0 TB per month",
+					"DT Intra-Region:": "0 TB per month"
+				}
+			},
+			{
+				"Service Name": "Amazon RDS for MySQL",
+				"Description": "Single-AZ db.t3.micro MySQL POC, 20GB gp3, 20GB backups retained, no Multi-AZ.",
+				"Region": "US East (N. Virginia)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "55.34",
+					"upfront": "0.00",
+					"12 months": "664.02"
+				},
+				"Properties": {
+					"Storage amount": "20 GB",
+					"Storage for each RDS instance": "General Purpose SSD (gp3)",
+					"Nodes": "1",
+					"Instance type": "db.t3.micro",
+					"Utilization (On-Demand only)": "100 %Utilized/Month",
+					"Deployment option": "Single-AZ",
+					"Pricing strategy": "OnDemand",
+					"Additional backup storage": "5 GB"
+				}
+			},
+			{
+				"Service Name": "S3 Standard",
+				"Description": "10GB static assets/backups, low POC traffic; adjust post-loadtest",
+				"Region": "US East (N. Virginia)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "0.24",
+					"upfront": "0.00",
+					"12 months": "2.88"
+				},
+				"Properties": {
+					"S3 Standard storage": "10 GB per month",
+					"PUT, COPY, POST, LIST requests to S3 Standard": "1000",
+					"GET, SELECT, and all other requests from S3 Standard": "10000"
+				}
+			},
+			{
+				"Service Name": "Data Transfer",
+				"Description": "10GB static assets/backups, low POC traffic; adjust post-loadtest",
+				"Region": "US East (N. Virginia)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "0.00",
+					"upfront": "0.00",
+					"12 months": "0.00"
+				},
+				"Properties": {}
+			},
+			{
+				"Service Name": "AWS Secrets Manager",
+				"Region": "US East (N. Virginia)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "0.41",
+					"upfront": "0.00",
+					"12 months": "4.92"
+				},
+				"Properties": {
+					"Number of secrets": "1",
+					"Average duration of each secret": "30 days",
+					"Number of API calls": "1000 per month"
+				}
+			},
+			{
+				"Service Name": "Amazon CloudWatch",
+				"Description": "Baseline metrics free; conservative 1GB logs ingestion",
+				"Region": "US East (N. Virginia)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "4.75",
+					"upfront": "0.00",
+					"12 months": "57.05"
+				},
+				"Properties": {
+					"Number of Metrics (includes detailed and custom metrics)": "10",
+					"Standard Logs: Data Ingested": "1 GB",
+					"Logs Delivered to S3: Data Ingested": "5 GB"
+				}
+			},
+			{
+				"Service Name": "AWS Data Transfer",
+				"Region": "US East (N. Virginia)",
+				"Status": "",
+				"Service Cost": {
+					"monthly": "0.00",
+					"upfront": "0.00",
+					"12 months": "0.00"
+				},
+				"Properties": {
+					"DT Inbound: Internet": "10 GB per month",
+					"DT Outbound: Not selected": "0 TB per month",
+					"DT Intra-Region:": "0 TB per month"
+				}
+			}
+		]
+	}
+}
